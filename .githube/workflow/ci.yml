@@ -1,0 +1,21 @@
+#Push main
+#Lancer les tests
+#Build
+#Push sur docker hub
+
+#Declencheur
+
+on:
+  push:
+    branches: ['main']
+
+#Jobs
+
+jobs:
+  Build:
+    runs-on: ubuntu-slim
+    steps:
+    #Step exemple
+      - name: Exemple
+        run: echo "My CI"
+
