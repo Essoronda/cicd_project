@@ -28,5 +28,6 @@ jobs:
   test_api:
     runs-on: ubuntu-slim
     steps:
-    - name: "Test api endpoints"
-      run: node test.js
+      - uses: actions/checkoup@v4
+      - name: "Test api endpoints"
+        run: node test.js
