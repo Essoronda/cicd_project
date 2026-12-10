@@ -30,4 +30,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: "Test api endpoints"
-        run: node test.js
+        run: node tests.js
