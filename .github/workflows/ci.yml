@@ -19,7 +19,7 @@ jobs:
     steps:
     #Step 1
       - name: Exemple
-        run: echo "My CI"
+        run: echo "My CI to day"
       #step 2
       - name: Show ip
         run: ip a
